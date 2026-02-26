@@ -402,6 +402,20 @@ textarea{
 }
 @media (max-width:900px){
 
+
+nav ul {
+  gap: 20px;
+}
+#open-icon{
+  display: none;
+}
+#close-icon{
+  display: none;
+}
+
+a { 
+  font-size: 14px;
+}
   .hero-section {
     padding-bottom: 20px;
   }
